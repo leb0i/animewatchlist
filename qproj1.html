@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Queer Themes & Censorship in Shojo Anime (1967–1998)</title>
+  <style>
+    /* Basic Student-Style Layout & Styling */
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #f4f4f9;
+      color: #222;
+      margin: 0;
+      padding: 20px;
+      line-height: 1.5;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 25px;
+      border: 1px solid #ccc;
+    }
+
+    header {
+      border-bottom: 2px solid #333;
+      padding-bottom: 15px;
+      margin-bottom: 25px;
+    }
+
+    header h1 {
+      margin: 0 0 8px 0;
+      font-size: 24px;
+      color: #2c2c54;
+    }
+
+    header p {
+      margin: 0;
+      font-size: 14px;
+      color: #555;
+    }
+
+    /* Simple Vertical Timeline */
+    .timeline {
+      border-left: 4px solid #40407a;
+      padding-left: 20px;
+      margin-left: 10px;
+    }
+
+    .timeline-card {
+      background: #fafafa;
+      border: 1px solid #bbb;
+      padding: 15px;
+      margin-bottom: 20px;
+      position: relative;
+    }
+
+    /* Simple dot on the timeline line */
+    .timeline-card::before {
+      content: "";
+      width: 12px;
+      height: 12px;
+      background: #40407a;
+      border-radius: 50%;
+      position: absolute;
+      left: -28px;
+      top: 18px;
+    }
+
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      border-bottom: 1px solid #ddd;
+      padding-bottom: 6px;
+      margin-bottom: 10px;
+    }
+
+    .year-badge {
+      background: #40407a;
+      color: #fff;
+      font-weight: bold;
+      padding: 2px 8px;
+      font-size: 13px;
+      border-radius: 3px;
+    }
+
+    .card-title {
+      font-size: 18px;
+      font-weight: bold;
+      margin: 0;
+    }
+
+    .tag-label {
+      font-size: 12px;
+      color: #555;
+      font-style: italic;
+    }
+
+    .section-box {
+      margin-top: 10px;
+      font-size: 14px;
+    }
+
+    .abroad-box {
+      background-color: #fff8e7;
+      border-left: 3px solid #d9822b;
+      padding: 8px 12px;
+      margin-top: 10px;
+      font-size: 13.5px;
+    }
+
+    /* Video Embed Area */
+    .video-container {
+      margin-top: 12px;
+    }
+
+    .video-container iframe,
+    .video-container video {
+      width: 100%;
+      height: 315px;
+      border: 1px solid #999;
+      background: #000;
+    }
+
+    /* Static Curator's Note Section (Part 5 Requirement) */
+    .curators-note {
+      margin-top: 30px;
+      padding: 15px;
+      background-color: #f0f0f0;
+      border: 1px solid #bbb;
+    }
+
+    .curators-note h3 {
+      margin-top: 0;
+      margin-bottom: 8px;
+      font-size: 16px;
+      color: #2c2c54;
+    }
+
+    .curators-note p {
+      margin: 0;
+      font-size: 14px;
+      color: #222;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <h1>Queer Themes & Censorship in 1960s–1990s Shojo Anime</h1>
+     
+    </header>
+
+    <!-- Timeline Container -->
+    <div class="timeline" id="timeline-list"></div>
+
+    <!-- Static Curator's Note (Edit the text inside the <p> tag directly in your code) -->
+    <div class="curators-note">
+      <h3>Curator's Note</h3>
+      <p>
+        [Replace this text in your HTML file with your 75–100 word curator's note. Identify one specific claim or fact shown in your timeline above—such as how Cloverway altered Sailor Uranus and Sailor Neptune's relationship for North American broadcast—and cite the exact source from your Works Cited that it came from.]
+      </p>
+    </div>
+  </div>
+
+  <script>
+    // Programmer-controlled dataset: paste any YouTube, Vimeo, or .mp4 URL inside videoUrl
+    const animeData = [
+      {
+        year: 1967,
+        title: "Princess Knight (Ribon no Kishi)",
+        tag: "Precursor / Fairytale Setting",
+        desc: "Created by Osamu Tezuka, Sapphire is born with both a girl's body and a boy's heart due to an angel's mistake, forcing her to live publicly as a prince. Setting the story in a European fairytale kingdom allowed Tezuka to explore gender fluidity without clashing with contemporary Japanese social norms.",
+        abroad: "When NBC Enterprises licensed the English dub in the late 1960s, episodes were heavily re-edited and aired out of order for American children's TV, downplaying the existential gender-identity themes in favor of simple action-adventure plots.",
+        videoUrl: "" // Example: "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+      },
+      {
+        year: 1979,
+        title: "The Rose of Versailles (Lady Oscar)",
+        tag: "Historical Distancing / Gender Nonconformity",
+        desc: "Raised as a man to command the French Royal Guard, Oscar François de Jarjayes challenges strict gender roles and attracts romantic devotion from both men and women. Using pre-Revolutionary France created cultural distance so these themes could air on mainstream TV.",
+        abroad: "Never broadcast on US television during the 1980s due to mature political and gender themes. In Italy (where it was a massive hit as 'Lady Oscar'), broadcasters initially censored lines clarifying Oscar's identity and even changed her title to 'Mademoiselle' in early dubs.",
+        videoUrl: ""
+      },
+      {
+        year: 1991,
+        title: "Oniisama e… (Dear Brother)",
+        tag: "Class S Subtext / Melodrama",
+        desc: "Set at an elite all-girls academy, the series portrays intense romantic and emotional bonds between female students (such as Rei and Fukiko). It drew on classic 'Class S' literature, which Japanese broadcasters often viewed as harmless adolescent admiration rather than taboo adult romance.",
+        abroad: "Because of its dark themes (suicide, drug addiction, and explicit same-sex obsession), no North American TV network picked it up in the 1990s; it remained uncut only via subtitled home-video releases much later.",
+        videoUrl: ""
+      },
+      {
+        year: 1992,
+        title: "Sailor Moon",
+        tag: "Heroic Visibility / Plausible Deniability",
+        desc: "Features openly queer heroes—including Sailor Uranus and Sailor Neptune (a canon lesbian couple) and the gender-fluid Sailor Starlights—portrayed as noble protectors rather than villains, directly breaking away from the tragic tropes seen in Western media.",
+        abroad: "Infamously censored in North America by DIC and Cloverway: Uranus and Neptune were rewritten as 'cousins' (creating awkward romantic subtext), male villains Zoisite and Fisheye were redubbed as women, and the final season (Sailor Stars) was skipped entirely on US TV.",
+        videoUrl: ""
+      },
+      {
+        year: 1997,
+        title: "Revolutionary Girl Utena",
+        tag: "Surrealist Symbolism / Deconstruction",
+        desc: "Director Kunihiko Ikuhara used theatrical duels, shadow puppets, and fairytale metaphors to critique heteropatriarchy and center the queer romance between Utena Tenjou and Anthy Himemiya without triggering explicit broadcast bans.",
+        abroad: "Avoided television censorship in the US because Nozomi Entertainment/Central Park Media released it directly to VHS and DVD uncut, allowing its queer themes to reach Western fans intact.",
+        videoUrl: ""
+      },
+      {
+        year: 1998,
+        title: "Cardcaptor Sakura",
+        tag: "Normalized Romance / Soft Subtext",
+        desc: "Presents same-sex crushes—such as Syaoran's feelings for Yukito and Tomoyo's love for Sakura—as gentle, pure, and completely normal parts of growing up, avoiding labels that might provoke network censors.",
+        abroad: "In 2000, Nelvana heavily re-edited the series into 'Cardcaptors' for US Kids' WB—cutting episodes, reordering the plot to make Syaoran the co-lead, and erasing all romantic subtext between Syaoran and Yukito as well as Tomoyo's crush on Sakura.",
+        videoUrl: ""
+      }
+    ];
+
+    // Converts standard YouTube or Vimeo links into embeddable player URLs
+    function getEmbedUrl(url) {
+      if (!url) return "";
+      url = url.trim();
+
+      const ytMatch = url.match(/(?:youtube\.com\/(?:watch\?v=|embed\/|shorts\/)|youtu\.be\/)([a-zA-Z0-9_-]{11})/);
+      if (ytMatch) {
+        return "https://www.youtube.com/embed/" + ytMatch[1];
+      }
+
+      const vimeoMatch = url.match(/vimeo\.com\/(\d+)/);
+      if (vimeoMatch) {
+        return "https://player.vimeo.com/video/" + vimeoMatch[1];
+      }
+
+      return url;
+    }
+
+    // Renders all timeline cards sorted chronologically by year
+    function renderTimeline() {
+      const container = document.getElementById("timeline-list");
+      container.innerHTML = "";
+
+      animeData.sort((a, b) => a.year - b.year);
+
+      animeData.forEach((item) => {
+        const embedUrl = getEmbedUrl(item.videoUrl);
+        let videoHtml = "";
+
+        if (embedUrl) {
+          const isDirectVideo = embedUrl.endsWith(".mp4") || embedUrl.endsWith(".webm");
+          videoHtml = `
+            <div class="video-container">
+              ${isDirectVideo
+                ? `<video controls src="${embedUrl}"></video>`
+                : `<iframe src="${embedUrl}" allowfullscreen></iframe>`
+              }
+            </div>
+          `;
+        }
+
+        const card = document.createElement("div");
+        card.className = "timeline-card";
+        card.innerHTML = `
+          <div class="card-header">
+            <div>
+              <span class="year-badge">${item.year}</span>
+              <span class="card-title"> ${item.title}</span>
+            </div>
+            <span class="tag-label">[${item.tag}]</span>
+          </div>
+
+          <div class="section-box">
+            <strong>In Japan:</strong> ${item.desc}
+          </div>
+
+          ${item.abroad ? `
+            <div class="abroad-box">
+              <strong>Abroad / Export Censorship:</strong> ${item.abroad}
+            </div>
+          ` : ""}
+
+          ${videoHtml}
+        `;
+        container.appendChild(card);
+      });
+    }
+
+    renderTimeline();
+  </script>
+</body>
+</html>
